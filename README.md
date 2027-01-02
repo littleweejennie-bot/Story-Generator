@@ -2,7 +2,9 @@
 
 **Product case study by Jennifer Watson** · AI Build Cohort finalist
 
-[Explore the application demo](https://story-sprout-choose-your-own-adventure.lovable.app/)
+[![Watch the Story Sprout video demo on YouTube](https://img.youtube.com/vi/VkhbptDRMwA/hqdefault.jpg)](https://youtu.be/VkhbptDRMwA)
+
+[Watch the application demo on YouTube](https://youtu.be/VkhbptDRMwA)
 
 ## Product opportunity
 
@@ -28,4 +30,4 @@ Story Sprout was selected as an AI Build Cohort finalist.
 
 ## Repository scope
 
-This repository is a product showcase, not the complete application source code. The linked demo provides the interactive experience. Usage metrics, production readiness and automated test results are not claimed here.
+This repository is a product showcase, not the complete application source code. The linked video demonstrates the prototype in action. A live interactive version is not currently available. Usage metrics, production readiness and automated test results are not claimed here.
